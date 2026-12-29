@@ -45,7 +45,7 @@ This project uses the publicly available dataset from Kaggle:
 This dashboard and other files related to dashboard are part of my personal data visualization portfolio.  
 **Do not copy, modify, redistribute, or reuse** these assets without permission.
 
-© 2025 Abin Antony P J. All rights reserved.
+© 2026 Abin Antony P J. All rights reserved.
 
 ---
 
@@ -71,7 +71,7 @@ This project showcases my skills in business analytics, including data-driven pr
 
 ## About Me
 
-I'm **Abin Antony P J**, a business graduate with a data science background, focused on business analysis. I apply data-driven methods and visual storytelling to solve real-world problems. Available for freelance and contract opportunities.
+I'm **Abin Antony P J**, a Business Analyst with a background in business administration and data science. I specialize in business requirements analysis, stakeholder collaboration, functional documentation, and supporting product development through structured problem-solving. I combine business analysis with data-driven insights and visualization using Power BI, Excel, and SQL to help organizations make informed decisions and improve business processes. Open to full-time, freelance, and contract opportunities.
 
 ---
 ## License
